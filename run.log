@@ -1,0 +1,14 @@
+2026-06-08T11:54:38+0530 INFO Job start timestamp=2026-06-08T06:24:38.832710+00:00
+2026-06-08T11:54:38+0530 INFO Loading config path=config.yaml
+2026-06-08T11:54:38+0530 INFO Config loaded
+2026-06-08T11:54:38+0530 INFO Config validated
+2026-06-08T11:54:38+0530 INFO Seed=42
+2026-06-08T11:54:38+0530 INFO Window=5
+2026-06-08T11:54:38+0530 INFO Version=v1
+2026-06-08T11:54:38+0530 INFO Loading dataset path=data.csv
+2026-06-08T11:54:38+0530 INFO Rows loaded=10000
+2026-06-08T11:54:38+0530 INFO Computing rolling mean using window=5 min_periods=5
+2026-06-08T11:54:38+0530 INFO Generating signal; first window-1 NaN rolling means produce signal=0
+2026-06-08T11:54:38+0530 INFO Metrics summary={"latency_ms": 158, "metric": "signal_rate", "rows_processed": 10000, "seed": 42, "status": "success", "value": 0.4976, "version": "v1"}
+2026-06-08T11:54:38+0530 INFO Job end
+2026-06-08T11:54:38+0530 INFO Final status=success
